@@ -21,5 +21,8 @@ A lightweight Python script to batch-convert raw binary (`.bin`) acoustic record
    ```
    Converted `.wav` files will be saved in the same folder alongside the original `.bin` files.
 
+## Legacy MATLAB Version
+Looking for the original 2015 MATLAB version used in earlier field deployments? See **[pam-matlab-legacy](https://github.com)**—shared openly for historical reproducibility and to illustrate the transition from proprietary MATLAB scripts to open-source Python tools.
+
 ## Author
 Dr. Heather Spence — [HeatherSpence.net](https://heatherspence.net)
