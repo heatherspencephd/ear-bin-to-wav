@@ -1,2 +1,25 @@
-# ear-bin-to-wav
-Python script to convert raw .bin acoustic files from an Ecological Acoustic Recorder (EAR) into standard .wav audio files.
+# EAR `.bin` to `.wav` Converter
+
+A lightweight Python script to batch-convert raw binary (`.bin`) acoustic recordings from Ecological Acoustic Recorders (EAR) into standard `.wav` audio files.
+
+## Requirements
+- **Python 3.x**
+- Uses Python's built-in standard library only (`os` and `wave`) — no external packages or `pip install` required.
+
+## How to Use
+1. Download `ear_bin_to_wav.py`.
+2. Open the script in any text editor or Python IDE and update the configuration variables at the top:
+   - **`bin_folder`**: Path to the folder containing your `.bin` files.
+   - **`filename_suffix`** *(optional)*: Text to append before `.wav` (for example, `'_site201206'`), or leave as `''` to keep the original filename.
+3. Verify the audio parameters match your EAR deployment settings:
+   - `setnchannels(1)` — Mono audio
+   - `setsampwidth(2)` — 16-bit audio (2 bytes per sample)
+   - `setframerate(80000)` — Sample rate in Hz (default `80000` for 80 kHz)
+4. Run the script:
+   ```bash
+   python ear_bin_to_wav.py
+   ```
+   Converted `.wav` files will be saved in the same folder alongside the original `.bin` files.
+
+## Author
+Dr. Heather Spence — [HeatherSpence.net](https://heatherspence.net)
