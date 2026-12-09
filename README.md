@@ -24,5 +24,12 @@ A lightweight Python script to batch-convert raw binary (`.bin`) acoustic record
 ## Legacy MATLAB Version
 Looking for the original 2015 MATLAB version used in earlier field deployments? See **[pam-matlab-legacy](https://github.com)**—shared openly for historical reproducibility and to illustrate the transition from proprietary MATLAB scripts to open-source Python tools.
 
+## Also Available on Codeberg
+
+Mirrors of both the open-source Python version and the legacy MATLAB version are hosted on [Codeberg](https://codeberg.org/heatherspence):
+
+* **Python version (recommended):** [codeberg.org/heatherspence/ear-bin-to-wav](https://codeberg.org/heatherspence/ear-bin-to-wav) — A dependency-free Python 3 script for converting raw `.bin` EAR recordings to `.wav` files without a MATLAB license.
+* **Legacy MATLAB version:** [codeberg.org/heatherspence/pam-matlab-legacy](https://codeberg.org/heatherspence/pam-matlab-legacy) — The original 2015 MATLAB script, archived for historical reproducibility.
+
 ## Author
 Dr. Heather Spence — [HeatherSpence.net](https://heatherspence.net)
